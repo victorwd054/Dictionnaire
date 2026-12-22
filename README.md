@@ -15,12 +15,11 @@ Sélection du 19 décembre 2026.
 - **Liseuses compatibles StarDict** — Depuis [Boox/Japonais](Boox/Japonais/), copie le dossier `JMdict_FR`, le dossier `Grammaire_JP_FR` ou les deux dans le répertoire des dictionnaires de la liseuse. Garde ensemble les fichiers `.ifo`, `.idx` et `.dict` de chaque dossier.
 - **Format U8** — Utilise le fichier de CFDICT+ si ton application demande ce format.
 
-## Sources et crédits
+## Sources, crédits et licences
 
-- [Jitendex](https://jitendex.org), © Stephen Kraus 2023–2026. Adaptation française avec des définitions de JMdict FR.
-- JMdict, Electronic Dictionary Research and Development Group (EDRDG). Révision française locale.
-- CFDICT de Chine Informations, enrichi avec CC-CEDICT de MDBG et de ses contributeurs. Traductions complémentaires et corrections en français.
+Les mentions ci-dessous reprennent les crédits des fichiers `index.json` des archives Yomitan.
 
-La grammaire du 17 décembre 2026 ne précise pas de licence dans son fichier `index.json`.
-Les archives de Jitendex, JMdict et CFDICT+ indiquent la licence [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-Consulte le fichier `index.json` de chaque ZIP pour les crédits détaillés et les références des données intégrées.
+- **[Jitendex](https://jitendex.org)** — © Stephen Kraus 2023–2026, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Adaptation française avec des définitions de JMdict FR. Les exemples issus de [Tatoeba](https://tatoeba.org/) sont sous [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Les liens des exemples français repris de Tatoeba renvoient à leurs crédits.
+- **JMdict FR** — [EDRDG](https://www.edrdg.org/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Révision française locale du 19 décembre 2026.
+- **CFDICT+** — [CFDICT](https://www.chine-informations.com/chinois/open/CFDICT/) © Chine Informations (CC BY-SA, version non précisée dans le ZIP), enrichi avec CC-CEDICT © MDBG et contributeurs ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Traductions complémentaires et corrections en français.
+- **Grammaire JP-FR** — L’archive du 17 décembre 2026 ne précise pas de licence dans son fichier `index.json`.
