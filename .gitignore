@@ -1,0 +1,12 @@
+# Ne suivre que les exports sélectionnés et la documentation.
+*
+!*/
+!/.gitignore
+!/README.md
+!/Yomitan/Japonais/JMdict_FR_corrige_yomitan.zip
+!/Yomitan/Japonais/Jitendex_FR_yomitan.zip
+!/Yomitan/Chinois/CFDICT+_corrige.zip
+!/Boox/Japonais/JMdict_FR/JMdict_FR.dict
+!/Boox/Japonais/JMdict_FR/JMdict_FR.idx
+!/Boox/Japonais/JMdict_FR/JMdict_FR.ifo
+!/Format U8/Chinois/CFDICT+_corrige.u8
